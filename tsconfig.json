@@ -19,5 +19,25 @@
     "strictInjectionParameters": true,
     "strictInputAccessModifiers": true
   },
-  "files": []
+  "files": [],
+  "references": [
+    {
+      "path": "./projects/shell/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/shell/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/mfe-clientes/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/mfe-clientes/tsconfig.spec.json"
+    },
+    {
+      "path": "./projects/mfe-produtos/tsconfig.app.json"
+    },
+    {
+      "path": "./projects/mfe-produtos/tsconfig.spec.json"
+    }
+  ]
 }

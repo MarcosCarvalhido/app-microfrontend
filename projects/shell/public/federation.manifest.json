@@ -1,0 +1,4 @@
+{
+  "mfe-clientes": "http://localhost:4201/remoteEntry.json",
+  "mfe-produtos": "http://localhost:4201/remoteEntry.json"
+}
