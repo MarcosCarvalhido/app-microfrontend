@@ -1,0 +1,39 @@
+:host {
+    display: block;
+    font-family: system-ui, sans-serif;
+    color: #163151;
+}
+
+header {
+    background: #123765;
+    color: white;
+    padding: 20px 6%;
+}
+
+h1 {
+    margin: 0 0 16px;
+    font-size: 22px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+nav a {
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+nav a:hover,
+nav a.ativo {
+    background: white;
+    color: #123765;
+}
+
+main {
+    margin: 30px 6%;
+}
